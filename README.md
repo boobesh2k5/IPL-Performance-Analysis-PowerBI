@@ -4,8 +4,9 @@ Created by M Boobeshwaran
 
 📷 Dashboard Preview
 
-Main Report View
-![IPL Dashboard Report View](screenshots/Report%20View.png)
+![IPL Dashboard Report View](screenshots/report_view.png)
+
+
 
 📌 Project Overview
 
